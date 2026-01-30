@@ -1,0 +1,39 @@
+AI & ML Internship – Task 10 Learning Report
+KNN: Handwritten Digit Classification
+
+In this task, I worked on implementing the K-Nearest Neighbors (KNN) algorithm
+for handwritten digit classification using the Scikit-learn Digits dataset.
+The main goal of this task was to understand how distance-based classification
+works and how the choice of K affects model performance.
+
+I began by loading the dataset and examining its structure to clearly understand
+the input features and output labels. The dataset consists of handwritten digit
+images from 0 to 9, where each image is of size 8x8 pixels. These images are
+flattened into 64 numerical features. Before moving to model training, I
+visualized a few sample images to verify that the data was loaded correctly and
+that the labels matched the corresponding digit images.
+
+After understanding the dataset, I split it into training and testing sets using
+an 80–20 ratio. I used stratified sampling to ensure that all digit classes were
+evenly distributed in both sets. Since KNN is a distance-based algorithm, I
+applied feature scaling using StandardScaler. This step was important because
+features with larger values can dominate distance calculations and negatively
+affect model performance if scaling is not applied.
+
+I then trained a KNN model with an initial K value of 3 and evaluated its accuracy
+on the test data. To analyze the impact of different K values, I experimented
+with K values of 3, 5, 7, and 9. I recorded the accuracy for each value and plotted
+an Accuracy vs K graph. This helped me visually identify the best K value that
+provides a balance between underfitting and overfitting.
+
+Once the optimal K was selected, I evaluated the final model using a confusion
+matrix. The confusion matrix allowed me to see how well the model performed for
+each digit and which digits were commonly misclassified. Finally, I displayed
+sample test images along with their predicted and true labels to visually confirm
+the model’s predictions.
+
+Through this task, I gained a strong understanding of how the KNN algorithm works,
+why feature scaling is essential for distance-based models, and how hyperparameter
+tuning improves model performance. This task helped me develop a more structured
+and professional approach to building, evaluating, and presenting machine
+learning models.
